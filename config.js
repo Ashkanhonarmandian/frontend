@@ -1,7 +1,7 @@
 // config.js - Configuration for Strapi Backend Connection
 const CONFIG = {
   // Base URL for your Strapi backend
-  BASE_URL: 'http://localhost:1337',
+  BASE_URL: 'http://146.19.130.16',
   
   // API endpoints
   API: {
